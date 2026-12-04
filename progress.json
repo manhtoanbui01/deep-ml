@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:39:28.671Z",
+  "generated_at": "2026-12-04T15:02:07.723Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -150,6 +150,17 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-04T14:39:28.040Z",
       "last_pushed_at": "2026-12-04T14:39:28.040Z"
+    },
+    "math:127": {
+      "kind": "math",
+      "id": "127",
+      "title": "Precision and Recall at a Threshold",
+      "difficulty": "easy",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/127",
+      "path": "math/0127-precision-and-recall-at-a-threshold",
+      "first_solved_at": "2026-12-04T15:02:06.660Z",
+      "last_pushed_at": "2026-12-04T15:02:06.660Z"
     }
   }
 }
