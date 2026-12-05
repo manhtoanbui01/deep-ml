@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:14:02.164Z",
+  "generated_at": "2026-12-05T06:52:58.839Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -161,6 +161,19 @@
       "path": "math/0127-precision-and-recall-at-a-threshold",
       "first_solved_at": "2026-12-04T15:02:06.660Z",
       "last_pushed_at": "2026-12-04T15:02:06.660Z"
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-12-05T06:52:58.222Z",
+      "last_pushed_at": "2026-12-05T06:52:58.222Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
