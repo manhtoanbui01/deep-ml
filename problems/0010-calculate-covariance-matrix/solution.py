@@ -8,6 +8,17 @@ def calculate_covariance_matrix(vectors) -> torch.Tensor:
     """
     v_t = torch.as_tensor(vectors, dtype=torch.float)
     # Your implementation here
-    return torch.cov(v_t)
+    # return torch.cov(v_t)
+    mean = v_t.mean(dim=1).reshape(-1, 1)
+    num_samples = v_t.shape[1]
+    cov_v = 0
+    for i in range(num_samples):
+        x = v_t[:, i].reshape(-1, 1)
+        cov_v += (x - mean) @ (x - mean).T
+    return cov_v / (num_samples - 1)
+
+    
+
+
 
 
