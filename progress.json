@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:40:52.274Z",
+  "generated_at": "2026-12-07T14:24:58.460Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -265,6 +265,19 @@
       "last_pushed_at": "2026-12-06T13:40:49.371Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:30": {
+      "kind": "problem",
+      "id": "30",
+      "title": "Batch Iterator for Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/30",
+      "path": "problems/0030-batch-iterator-for-dataset",
+      "first_solved_at": "2026-12-07T14:24:57.033Z",
+      "last_pushed_at": "2026-12-07T14:24:57.033Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
