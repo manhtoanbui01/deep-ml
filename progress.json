@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:07:42.418Z",
+  "generated_at": "2026-12-10T00:11:35.814Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -421,6 +421,19 @@
       "last_pushed_at": "2026-12-10T00:07:41.592Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:73": {
+      "kind": "problem",
+      "id": "73",
+      "title": "Calculate Dice Score for Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/73",
+      "path": "problems/0073-calculate-dice-score-for-classification",
+      "first_solved_at": "2026-12-10T00:11:35.017Z",
+      "last_pushed_at": "2026-12-10T00:11:35.017Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
