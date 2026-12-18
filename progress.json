@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:06:33.239Z",
+  "generated_at": "2026-12-18T07:46:10.318Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -655,6 +655,19 @@
       "last_pushed_at": "2026-12-16T08:05:56.769Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:408": {
+      "kind": "problem",
+      "id": "408",
+      "title": "Pre-Norm vs Post-Norm Transformer Block",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/408",
+      "path": "problems/0408-pre-norm-vs-post-norm-transformer-block",
+      "first_solved_at": "2026-12-18T07:46:09.490Z",
+      "last_pushed_at": "2026-12-18T07:46:09.490Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
