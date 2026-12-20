@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:54:02.985Z",
+  "generated_at": "2026-12-20T12:41:14.561Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -720,6 +720,19 @@
       "last_pushed_at": "2026-12-19T14:54:00.198Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:121": {
+      "kind": "problem",
+      "id": "121",
+      "title": "Vector Element-wise Sum",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/121",
+      "path": "problems/0121-vector-element-wise-sum",
+      "first_solved_at": "2026-12-20T12:41:11.191Z",
+      "last_pushed_at": "2026-12-20T12:41:11.191Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
